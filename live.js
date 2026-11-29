@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "source": "unstop.com",
  "items": [
   {
@@ -8,9 +8,20 @@ window.LIVE = {
    "title": "Markagon 2026: The Ultimate Marketing Case Competition",
    "org": "International Management Institute (IMI), New Delhi",
    "festival": "",
-   "ends": "2026-11-30T17:52:26+05:30",
+   "ends": "2026-12-01T23:59:26+05:30",
    "url": "https://unstop.com/competitions/markagon-2026-the-ultimate-marketing-case-competition-international-management-institute-imi-new-delhi-1816905",
    "region": "online",
+   "match": null,
+   "track": "Marketing"
+  },
+  {
+   "id": 1784601,
+   "title": "Kotler Sutra: The Marketing Case Competition",
+   "org": "Indian Institute of Management (IIM), Kozhikode",
+   "festival": "",
+   "ends": "2026-12-04T23:59:54+05:30",
+   "url": "https://unstop.com/competitions/kotler-sutra-the-marketing-case-competition-backwaters-2027-iim-kozhikodes-management-festival-indian-insti-1784601",
+   "region": "offline",
    "match": null,
    "track": "Marketing"
   },
@@ -24,17 +35,6 @@ window.LIVE = {
    "region": "hybrid",
    "match": null,
    "track": "Product"
-  },
-  {
-   "id": 1784601,
-   "title": "Kotler Sutra: The Marketing Case Competition",
-   "org": "Indian Institute of Management (IIM), Kozhikode",
-   "festival": "",
-   "ends": "2026-12-04T23:59:54+05:30",
-   "url": "https://unstop.com/competitions/kotler-sutra-the-marketing-case-competition-backwaters-2027-iim-kozhikodes-management-festival-indian-insti-1784601",
-   "region": "offline",
-   "match": null,
-   "track": "Marketing"
   },
   {
    "id": 1806018,
