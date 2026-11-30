@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "source": "unstop.com",
  "items": [
   {
@@ -15,17 +15,6 @@ window.LIVE = {
    "track": "Marketing"
   },
   {
-   "id": 1784601,
-   "title": "Kotler Sutra: The Marketing Case Competition",
-   "org": "Indian Institute of Management (IIM), Kozhikode",
-   "festival": "",
-   "ends": "2026-12-04T23:59:54+05:30",
-   "url": "https://unstop.com/competitions/kotler-sutra-the-marketing-case-competition-backwaters-2027-iim-kozhikodes-management-festival-indian-insti-1784601",
-   "region": "offline",
-   "match": null,
-   "track": "Marketing"
-  },
-  {
    "id": 1806004,
    "title": "ProdSprint 2027 - Product-Case Competition",
    "org": "Indian Institute of Technology (IIT), Madras",
@@ -35,6 +24,17 @@ window.LIVE = {
    "region": "hybrid",
    "match": null,
    "track": "Product"
+  },
+  {
+   "id": 1784601,
+   "title": "Kotler Sutra: The Marketing Case Competition",
+   "org": "Indian Institute of Management (IIM), Kozhikode",
+   "festival": "",
+   "ends": "2026-12-04T23:59:54+05:30",
+   "url": "https://unstop.com/competitions/kotler-sutra-the-marketing-case-competition-backwaters-2027-iim-kozhikodes-management-festival-indian-insti-1784601",
+   "region": "offline",
+   "match": null,
+   "track": "Marketing"
   },
   {
    "id": 1806018,
@@ -74,7 +74,7 @@ window.LIVE = {
    "title": "IL Igniting Minds season 5: Business Case-Study Competition X IIM Lucknow",
    "org": "Indian Institute of Management (IIM), Lucknow",
    "festival": "",
-   "ends": "2026-11-30T22:00:27+05:30",
+   "ends": "2026-12-02T23:59:27+05:30",
    "url": "https://unstop.com/competitions/il-igniting-minds-season-5-business-case-study-competition-x-iim-lucknow-manfest-varchasva-2026-27-iim-luck-1820849",
    "region": "hybrid",
    "match": null,
@@ -147,6 +147,17 @@ window.LIVE = {
    "track": "General"
   },
   {
+   "id": 1826384,
+   "title": "Kaun Banega Consultant (KBC): The Consulting Club",
+   "org": "Indian Institute of Management (IIM), Indore",
+   "festival": "",
+   "ends": "2026-12-07T00:00:00+05:30",
+   "url": "https://unstop.com/competitions/kaun-banega-consultant-kbc-the-consulting-club-iris-2027-iim-indore-1826384",
+   "region": "hybrid",
+   "match": null,
+   "track": "Consulting"
+  },
+  {
    "id": 1806030,
    "title": "Dataverse - The Business Analytics Challenge",
    "org": "Indian Institute of Technology (IIT), Madras",
@@ -164,17 +175,6 @@ window.LIVE = {
    "festival": "",
    "ends": "2026-11-30T23:59:00+05:30",
    "url": "https://unstop.com/competitions/chanakyaneeti-2027-the-consulting-event-iit-madras-1806014",
-   "region": "hybrid",
-   "match": null,
-   "track": "Consulting"
-  },
-  {
-   "id": 1826384,
-   "title": "Kaun Banega Consultant (KBC): The Consulting Club",
-   "org": "Indian Institute of Management (IIM), Indore",
-   "festival": "",
-   "ends": "2026-12-07T00:00:00+05:30",
-   "url": "https://unstop.com/competitions/kaun-banega-consultant-kbc-the-consulting-club-iris-2027-iim-indore-1826384",
    "region": "hybrid",
    "match": null,
    "track": "Consulting"
