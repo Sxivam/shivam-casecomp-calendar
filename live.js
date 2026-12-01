@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "source": "unstop.com",
  "items": [
   {
@@ -13,17 +13,6 @@ window.LIVE = {
    "region": "online",
    "match": null,
    "track": "Marketing"
-  },
-  {
-   "id": 1806004,
-   "title": "ProdSprint 2027 - Product-Case Competition",
-   "org": "Indian Institute of Technology (IIT), Madras",
-   "festival": "",
-   "ends": "2026-12-01T12:00:00+05:30",
-   "url": "https://unstop.com/competitions/prodman-2027-product-case-competition-iit-madras-1806004",
-   "region": "hybrid",
-   "match": null,
-   "track": "Product"
   },
   {
    "id": 1784601,
@@ -48,15 +37,15 @@ window.LIVE = {
    "track": "IT"
   },
   {
-   "id": 1814542,
-   "title": "Second Serving – A Business Revival Case Competition",
-   "org": "Indian Institute of Management (IIM), Guwahati",
+   "id": 1806004,
+   "title": "ProdSprint 2027 - Product-Case Competition",
+   "org": "Indian Institute of Technology (IIT), Madras",
    "festival": "",
-   "ends": "2026-12-01T00:00:00+05:30",
-   "url": "https://unstop.com/competitions/second-serving-a-business-revival-case-competition-indian-institute-of-management-iim-guwahati-1814542",
-   "region": "online",
+   "ends": "2026-12-02T23:59:00+05:30",
+   "url": "https://unstop.com/competitions/prodman-2027-product-case-competition-iit-madras-1806004",
+   "region": "hybrid",
    "match": null,
-   "track": "Strategy"
+   "track": "Product"
   },
   {
    "id": 1779001,
@@ -89,28 +78,6 @@ window.LIVE = {
    "url": "https://unstop.com/competitions/management-matrix-iris27-iris-2027-iim-indore-1827126",
    "region": "hybrid",
    "match": "IRIS",
-   "track": "General"
-  },
-  {
-   "id": 1797265,
-   "title": "Avatar: The Ultimate CEO",
-   "org": "Indian Institute of Management (IIM), Kozhikode",
-   "festival": "",
-   "ends": "2026-11-30T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/avatar-the-ultimate-ceo-indian-institute-of-management-iim-kozhikode-1797265",
-   "region": "offline",
-   "match": null,
-   "track": "Strategy"
-  },
-  {
-   "id": 1784591,
-   "title": "GameMaster Gala",
-   "org": "Indian Institute of Management (IIM), Kozhikode",
-   "festival": "",
-   "ends": "2026-11-30T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/gamemaster-gala-backwaters-2027-iim-kozhikodes-management-festival-indian-institute-of-management-iim-kozhi-1784591",
-   "region": "offline",
-   "match": null,
    "track": "General"
   },
   {
@@ -153,28 +120,6 @@ window.LIVE = {
    "festival": "",
    "ends": "2026-12-07T00:00:00+05:30",
    "url": "https://unstop.com/competitions/kaun-banega-consultant-kbc-the-consulting-club-iris-2027-iim-indore-1826384",
-   "region": "hybrid",
-   "match": null,
-   "track": "Consulting"
-  },
-  {
-   "id": 1806030,
-   "title": "Dataverse - The Business Analytics Challenge",
-   "org": "Indian Institute of Technology (IIT), Madras",
-   "festival": "",
-   "ends": "2026-11-30T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/dataverse-iit-madras-1806030",
-   "region": "online",
-   "match": null,
-   "track": "Analytics"
-  },
-  {
-   "id": 1806014,
-   "title": "Chanakyaneeti 2027 - The Consulting Event",
-   "org": "Indian Institute of Technology (IIT), Madras",
-   "festival": "",
-   "ends": "2026-11-30T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/chanakyaneeti-2027-the-consulting-event-iit-madras-1806014",
    "region": "hybrid",
    "match": null,
    "track": "Consulting"
