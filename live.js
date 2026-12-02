@@ -1,19 +1,8 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "source": "unstop.com",
  "items": [
-  {
-   "id": 1816905,
-   "title": "Markagon 2026: The Ultimate Marketing Case Competition",
-   "org": "International Management Institute (IMI), New Delhi",
-   "festival": "",
-   "ends": "2026-12-01T23:59:26+05:30",
-   "url": "https://unstop.com/competitions/markagon-2026-the-ultimate-marketing-case-competition-international-management-institute-imi-new-delhi-1816905",
-   "region": "online",
-   "match": null,
-   "track": "Marketing"
-  },
   {
    "id": 1784601,
    "title": "Kotler Sutra: The Marketing Case Competition",
@@ -37,17 +26,6 @@ window.LIVE = {
    "track": "IT"
   },
   {
-   "id": 1806004,
-   "title": "ProdSprint 2027 - Product-Case Competition",
-   "org": "Indian Institute of Technology (IIT), Madras",
-   "festival": "",
-   "ends": "2026-12-02T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/prodman-2027-product-case-competition-iit-madras-1806004",
-   "region": "hybrid",
-   "match": null,
-   "track": "Product"
-  },
-  {
    "id": 1779001,
    "title": "Synergy '26: Orion Case Study Competition",
    "org": "Xavier School of Management (XLRI), Jamshedpur",
@@ -55,17 +33,6 @@ window.LIVE = {
    "ends": "2027-01-05T00:01:00+05:30",
    "url": "https://unstop.com/competitions/synergy-26-orion-case-study-competition-xavier-school-of-management-xlri-jamshedpur-1779001",
    "region": "online",
-   "match": null,
-   "track": "General"
-  },
-  {
-   "id": 1820849,
-   "title": "IL Igniting Minds season 5: Business Case-Study Competition X IIM Lucknow",
-   "org": "Indian Institute of Management (IIM), Lucknow",
-   "festival": "",
-   "ends": "2026-12-02T23:59:27+05:30",
-   "url": "https://unstop.com/competitions/il-igniting-minds-season-5-business-case-study-competition-x-iim-lucknow-manfest-varchasva-2026-27-iim-luck-1820849",
-   "region": "hybrid",
    "match": null,
    "track": "General"
   },
