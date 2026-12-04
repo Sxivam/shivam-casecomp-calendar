@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-02",
+ "updated": "2026-12-04",
  "source": "unstop.com",
  "items": [
   {
@@ -52,7 +52,7 @@ window.LIVE = {
    "title": "White Knight: The Business Strategy Challenge",
    "org": "Indian Institute of Management (IIM), Kozhikode",
    "festival": "",
-   "ends": "2026-12-05T23:00:00+05:30",
+   "ends": "2026-12-08T23:00:00+05:30",
    "url": "https://unstop.com/competitions/white-knight-the-business-strategy-challenge-indian-institute-of-management-iim-kozhikode-1798067",
    "region": "offline",
    "match": null,
