@@ -1,6 +1,6 @@
 /* The Fest Map data. Edited by hand and by the weekly updater (scripts/update.mjs). */
 window.FEST = {
- "checked": "2026-11-25",
+ "checked": "2026-12-05",
  "events": [
   {
    "n": "Shaastra",
@@ -952,6 +952,66 @@ window.FEST = {
    },
    "added": "2026-11-05",
    "isNew": true
+  },
+  {
+   "added": "2026-12-05",
+   "isNew": true,
+   "n": "Building India Inc. (BII)",
+   "inst": "IIT Delhi",
+   "it": "Other",
+   "m": 2,
+   "d": "14-15 Feb",
+   "org": "Department of Management Studies, IIT Delhi",
+   "sub": "Annual business summit with the CaseQuest strategy case competition",
+   "reg": "North",
+   "cats": [
+    "management"
+   ],
+   "star": false,
+   "last": "2026",
+   "links": {
+    "unstop": "https://unstop.com/competitions/casequest-the-strategy-case-competition-dms-iit-delhi-1628636"
+   }
+  },
+  {
+   "added": "2026-12-05",
+   "isNew": true,
+   "n": "Strategy Storm",
+   "inst": "IIT Guwahati",
+   "it": "Other",
+   "m": 1,
+   "d": "15 Jan",
+   "org": "Consulting & Analytics Club, IIT Guwahati",
+   "sub": "Flagship global case competition with an on-campus finale",
+   "reg": "North-East",
+   "cats": [
+    "management"
+   ],
+   "star": false,
+   "last": "2026",
+   "links": {
+    "unstop": "https://unstop.com/competitions/strategy-storms-case-competition-2026-strategy-storm-2026-iit-guwahati-1605650"
+   }
+  },
+  {
+   "added": "2026-12-05",
+   "isNew": true,
+   "n": "Tech Zephyr",
+   "inst": "IIT Bhubaneswar",
+   "it": "Other",
+   "m": 10,
+   "d": "31 Oct",
+   "org": "Science and Technology Council (STC), IIT Bhubaneswar",
+   "sub": "Techno-management fest with a live business case study competition",
+   "reg": "East",
+   "cats": [
+    "management"
+   ],
+   "star": false,
+   "last": "2026",
+   "links": {
+    "unstop": "https://unstop.com/competitions/case-study-competition-tech-zephyr-40-indian-institute-of-technology-iit-bhubaneswar-1742778/amp"
+   }
   }
  ],
  "handles": [

@@ -2,6 +2,36 @@
 window.UPDATES = {
  "runs": [
   {
+   "date": "2026-12-05",
+   "changes": [
+    {
+     "id": "Building India Inc. (BII)",
+     "name": "Building India Inc. (BII)",
+     "field": "(new entry)",
+     "from": null,
+     "to": "Building India Inc. (BII)",
+     "source": "https://unstop.com/competitions/casequest-the-strategy-case-competition-dms-iit-delhi-1628636"
+    },
+    {
+     "id": "Strategy Storm",
+     "name": "Strategy Storm",
+     "field": "(new entry)",
+     "from": null,
+     "to": "Strategy Storm",
+     "source": "https://unstop.com/competitions/strategy-storms-case-competition-2026-strategy-storm-2026-iit-guwahati-1605650"
+    },
+    {
+     "id": "Tech Zephyr",
+     "name": "Tech Zephyr",
+     "field": "(new entry)",
+     "from": null,
+     "to": "Tech Zephyr",
+     "source": "https://unstop.com/competitions/case-study-competition-tech-zephyr-40-indian-institute-of-technology-iit-bhubaneswar-1742778/amp"
+    }
+   ],
+   "live": 24
+  },
+  {
    "date": "2026-11-25",
    "changes": [
     {
@@ -184,5 +214,5 @@ window.UPDATES = {
    "live": 24
   }
  ],
- "last": "2026-11-25"
+ "last": "2026-12-05"
 };
