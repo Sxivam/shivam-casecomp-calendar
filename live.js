@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "source": "unstop.com",
  "items": [
   {
@@ -8,7 +8,7 @@ window.LIVE = {
    "title": "Storylytics: The IT Case Competition | IRIS'27",
    "org": "Indian Institute of Management (IIM), Indore",
    "festival": "",
-   "ends": "2026-12-19T23:59:27+05:30",
+   "ends": "2026-12-14T08:33:35+05:30",
    "url": "https://unstop.com/competitions/storylytics-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1806018",
    "region": "hybrid",
    "match": "IRIS",
@@ -30,7 +30,7 @@ window.LIVE = {
    "title": "Unshelved 1.0 - Sales and Marketing Case competition",
    "org": "Indian Institute of Management (IIM), Jammu",
    "festival": "",
-   "ends": "2026-12-06T23:59:00+05:30",
+   "ends": "2026-12-07T23:59:00+05:30",
    "url": "https://unstop.com/competitions/unshelved-10-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832559",
    "region": "hybrid",
    "match": null,
@@ -70,22 +70,11 @@ window.LIVE = {
    "track": "General"
   },
   {
-   "id": 1832975,
-   "title": "Analyse & Allocate - M&A competition",
-   "org": "Indian Institute of Management (IIM), Jammu",
-   "festival": "",
-   "ends": "2026-12-08T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/analyse-allocate-ma-competition-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832975",
-   "region": "hybrid",
-   "match": null,
-   "track": "Finance"
-  },
-  {
    "id": 1832571,
    "title": "Kumbh: The Project Management Challenge",
    "org": "Indian Institute of Management (IIM), Jammu",
    "festival": "",
-   "ends": "2026-12-06T16:59:00+05:30",
+   "ends": "2026-12-07T23:59:00+05:30",
    "url": "https://unstop.com/competitions/kumbh-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832571",
    "region": "online",
    "match": null,
@@ -140,22 +129,22 @@ window.LIVE = {
    "title": "LaunchPad: Product and Project Management Simulation",
    "org": "Indian Institute of Management (IIM), Jammu",
    "festival": "",
-   "ends": "2026-12-06T16:59:00+05:30",
+   "ends": "2026-12-07T23:59:42+05:30",
    "url": "https://unstop.com/competitions/launchpad-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1833046",
    "region": "hybrid",
    "match": null,
    "track": "Product"
   },
   {
-   "id": 1832408,
-   "title": "Consultopia: A Consulting Utopia",
+   "id": 1832975,
+   "title": "Analyse & Allocate - M&A competition",
    "org": "Indian Institute of Management (IIM), Jammu",
    "festival": "",
-   "ends": "2026-12-06T23:59:53+05:30",
-   "url": "https://unstop.com/competitions/consultopia-a-consulting-utopia-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832408",
+   "ends": "2026-12-08T23:59:00+05:30",
+   "url": "https://unstop.com/competitions/analyse-allocate-ma-competition-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832975",
    "region": "hybrid",
    "match": null,
-   "track": "Consulting"
+   "track": "Finance"
   },
   {
    "id": 1790448,
