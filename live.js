@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "source": "unstop.com",
  "items": [
   {
@@ -24,17 +24,6 @@ window.LIVE = {
    "region": "hybrid",
    "match": null,
    "track": "Strategy"
-  },
-  {
-   "id": 1832559,
-   "title": "Unshelved 1.0 - Sales and Marketing Case competition",
-   "org": "Indian Institute of Management (IIM), Jammu",
-   "festival": "",
-   "ends": "2026-12-07T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/unshelved-10-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832559",
-   "region": "hybrid",
-   "match": null,
-   "track": "Marketing"
   },
   {
    "id": 1836369,
@@ -70,15 +59,15 @@ window.LIVE = {
    "track": "General"
   },
   {
-   "id": 1832571,
-   "title": "Kumbh: The Project Management Challenge",
+   "id": 1832975,
+   "title": "Analyse & Allocate - M&A competition",
    "org": "Indian Institute of Management (IIM), Jammu",
    "festival": "",
-   "ends": "2026-12-07T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/kumbh-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832571",
-   "region": "online",
+   "ends": "2026-12-08T23:59:00+05:30",
+   "url": "https://unstop.com/competitions/analyse-allocate-ma-competition-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832975",
+   "region": "hybrid",
    "match": null,
-   "track": "Ops"
+   "track": "Finance"
   },
   {
    "id": 1827126,
@@ -121,28 +110,6 @@ window.LIVE = {
    "ends": "2026-12-12T23:59:00+05:30",
    "url": "https://unstop.com/competitions/bullion-the-capital-edge-backwaters-2027-iim-kozhikodes-management-festival-indian-institute-of-management--1825251",
    "region": "offline",
-   "match": null,
-   "track": "Finance"
-  },
-  {
-   "id": 1833046,
-   "title": "LaunchPad: Product and Project Management Simulation",
-   "org": "Indian Institute of Management (IIM), Jammu",
-   "festival": "",
-   "ends": "2026-12-07T23:59:42+05:30",
-   "url": "https://unstop.com/competitions/launchpad-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1833046",
-   "region": "hybrid",
-   "match": null,
-   "track": "Product"
-  },
-  {
-   "id": 1832975,
-   "title": "Analyse & Allocate - M&A competition",
-   "org": "Indian Institute of Management (IIM), Jammu",
-   "festival": "",
-   "ends": "2026-12-08T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/analyse-allocate-ma-competition-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832975",
-   "region": "hybrid",
    "match": null,
    "track": "Finance"
   },
