@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "source": "unstop.com",
  "items": [
   {
@@ -59,17 +59,6 @@ window.LIVE = {
    "track": "General"
   },
   {
-   "id": 1832975,
-   "title": "Analyse & Allocate - M&A competition",
-   "org": "Indian Institute of Management (IIM), Jammu",
-   "festival": "",
-   "ends": "2026-12-08T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/analyse-allocate-ma-competition-empyrean-2026-an-era-reimagined-indian-institute-of-management-iim-jammu-1832975",
-   "region": "hybrid",
-   "match": null,
-   "track": "Finance"
-  },
-  {
    "id": 1827126,
    "title": "Management Matrix | IRIS'27",
    "org": "Indian Institute of Management (IIM), Indore",
@@ -79,28 +68,6 @@ window.LIVE = {
    "region": "hybrid",
    "match": "IRIS",
    "track": "General"
-  },
-  {
-   "id": 1797265,
-   "title": "Avatar: The Ultimate CEO",
-   "org": "Indian Institute of Management (IIM), Kozhikode",
-   "festival": "",
-   "ends": "2026-12-08T17:51:32+05:30",
-   "url": "https://unstop.com/competitions/avatar-the-ultimate-ceo-indian-institute-of-management-iim-kozhikode-1797265",
-   "region": "offline",
-   "match": null,
-   "track": "General"
-  },
-  {
-   "id": 1798067,
-   "title": "White Knight: The Business Strategy Challenge",
-   "org": "Indian Institute of Management (IIM), Kozhikode",
-   "festival": "",
-   "ends": "2026-12-08T23:00:00+05:30",
-   "url": "https://unstop.com/competitions/white-knight-the-business-strategy-challenge-indian-institute-of-management-iim-kozhikode-1798067",
-   "region": "offline",
-   "match": null,
-   "track": "Strategy"
   },
   {
    "id": 1825251,
