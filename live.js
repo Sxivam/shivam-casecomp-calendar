@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "source": "unstop.com",
  "items": [
   {
@@ -63,7 +63,7 @@ window.LIVE = {
    "title": "Management Matrix | IRIS'27",
    "org": "Indian Institute of Management (IIM), Indore",
    "festival": "",
-   "ends": "2026-12-19T11:59:00+05:30",
+   "ends": "2026-12-12T11:59:00+05:30",
    "url": "https://unstop.com/competitions/management-matrix-iris27-iris-2027-iim-indore-1827126",
    "region": "hybrid",
    "match": "IRIS",
@@ -81,6 +81,17 @@ window.LIVE = {
    "track": "Finance"
   },
   {
+   "id": 1826384,
+   "title": "Kaun Banega Consultant (KBC): The Consulting Club",
+   "org": "Indian Institute of Management (IIM), Indore",
+   "festival": "",
+   "ends": "2026-12-12T23:59:00+05:30",
+   "url": "https://unstop.com/competitions/kaun-banega-consultant-kbc-the-consulting-club-iris-2027-iim-indore-1826384",
+   "region": "hybrid",
+   "match": null,
+   "track": "Consulting"
+  },
+  {
    "id": 1790448,
    "title": "CHAKRAVYUH - The Flagship Business Event Of Xaviesta 5.0",
    "org": "Xavier Business School (XBS), St. Xavier's University, Kolkata",
@@ -90,17 +101,6 @@ window.LIVE = {
    "region": "hybrid",
    "match": null,
    "track": "General"
-  },
-  {
-   "id": 1826384,
-   "title": "Kaun Banega Consultant (KBC): The Consulting Club",
-   "org": "Indian Institute of Management (IIM), Indore",
-   "festival": "",
-   "ends": "2026-12-19T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/kaun-banega-consultant-kbc-the-consulting-club-iris-2027-iim-indore-1826384",
-   "region": "hybrid",
-   "match": null,
-   "track": "Consulting"
   }
  ]
 };
