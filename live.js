@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "source": "unstop.com",
  "items": [
   {
@@ -56,17 +56,6 @@ window.LIVE = {
    "url": "https://unstop.com/competitions/case-code-x-2026-iim-indore-x-iim-calcutta-1839335",
    "region": "online",
    "match": null,
-   "track": "General"
-  },
-  {
-   "id": 1827126,
-   "title": "Management Matrix | IRIS'27",
-   "org": "Indian Institute of Management (IIM), Indore",
-   "festival": "",
-   "ends": "2026-12-12T11:59:00+05:30",
-   "url": "https://unstop.com/competitions/management-matrix-iris27-iris-2027-iim-indore-1827126",
-   "region": "hybrid",
-   "match": "IRIS",
    "track": "General"
   },
   {
