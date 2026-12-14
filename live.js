@@ -1,19 +1,8 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "source": "unstop.com",
  "items": [
-  {
-   "id": 1806018,
-   "title": "Storylytics: The IT Case Competition | IRIS'27",
-   "org": "Indian Institute of Management (IIM), Indore",
-   "festival": "",
-   "ends": "2026-12-14T08:33:35+05:30",
-   "url": "https://unstop.com/competitions/storylytics-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1806018",
-   "region": "hybrid",
-   "match": "IRIS",
-   "track": "Technology"
-  },
   {
    "id": 1816502,
    "title": "Chakravyuh: National Strategy Case Competition",
@@ -57,17 +46,6 @@ window.LIVE = {
    "region": "online",
    "match": null,
    "track": "General"
-  },
-  {
-   "id": 1825251,
-   "title": "Bullion: The Capital Edge",
-   "org": "Indian Institute of Management (IIM), Kozhikode",
-   "festival": "",
-   "ends": "2026-12-13T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/bullion-the-capital-edge-backwaters-2027-iim-kozhikodes-management-festival-indian-institute-of-management--1825251",
-   "region": "offline",
-   "match": null,
-   "track": "Finance"
   },
   {
    "id": 1790448,
