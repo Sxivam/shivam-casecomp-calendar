@@ -1,6 +1,6 @@
 /* The Fest Map data. Edited by hand and by the weekly updater (scripts/update.mjs). */
 window.FEST = {
- "checked": "2026-12-05",
+ "checked": "2026-12-15",
  "events": [
   {
    "n": "Shaastra",
@@ -1012,6 +1012,24 @@ window.FEST = {
    "links": {
     "unstop": "https://unstop.com/competitions/case-study-competition-tech-zephyr-40-indian-institute-of-technology-iit-bhubaneswar-1742778/amp"
    }
+  },
+  {
+   "added": "2026-12-15",
+   "isNew": true,
+   "n": "Nova Unplugged",
+   "inst": "IIM Bangalore",
+   "it": "Other",
+   "m": 6,
+   "d": "15-18",
+   "org": "BBA and DBE students, IIM Bangalore",
+   "sub": "Case & Pitch Competitions",
+   "reg": "Bengaluru, Karnataka",
+   "cats": [
+    "management"
+   ],
+   "star": false,
+   "last": "2026",
+   "links": {}
   }
  ],
  "handles": [

@@ -2,6 +2,20 @@
 window.UPDATES = {
  "runs": [
   {
+   "date": "2026-12-15",
+   "changes": [
+    {
+     "id": "Nova Unplugged",
+     "name": "Nova Unplugged",
+     "field": "(new entry)",
+     "from": null,
+     "to": "Nova Unplugged",
+     "source": "https://nova-unplugged.dbeos.in/"
+    }
+   ],
+   "live": 24
+  },
+  {
    "date": "2026-12-05",
    "changes": [
     {
@@ -214,5 +228,5 @@ window.UPDATES = {
    "live": 24
   }
  ],
- "last": "2026-12-05"
+ "last": "2026-12-15"
 };
