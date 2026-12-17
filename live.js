@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "source": "unstop.com",
  "items": [
   {
@@ -8,7 +8,7 @@ window.LIVE = {
    "title": "The National Marketing Case Competition",
    "org": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
    "festival": "",
-   "ends": "2026-12-26T23:59:00+05:30",
+   "ends": "2026-12-23T23:59:00+05:30",
    "url": "https://unstop.com/competitions/national-marketing-case-competition-indian-institute-of-management-iim-kozhikode-kochi-campus-1845343",
    "region": "online",
    "match": null,
@@ -57,17 +57,6 @@ window.LIVE = {
    "region": "hybrid",
    "match": null,
    "track": "Strategy"
-  },
-  {
-   "id": 1846941,
-   "title": "AIKARTYA: The National Finance Case Competition",
-   "org": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
-   "festival": "",
-   "ends": "2026-12-26T23:59:41+05:30",
-   "url": "https://unstop.com/competitions/aikartya-the-national-finance-case-competition-kaivalya-2027-indian-institute-of-management-iim-kozhikode-k-1846941",
-   "region": "hybrid",
-   "match": null,
-   "track": "Finance"
   },
   {
    "id": 1850407,
@@ -186,83 +175,6 @@ window.LIVE = {
    "festival": "",
    "ends": "2026-12-18T00:00:00+05:30",
    "url": "https://unstop.com/competitions/samadhan-10-iim-lucknow-1846333",
-   "region": "hybrid",
-   "match": null,
-   "track": "General"
-  },
-  {
-   "id": 1836982,
-   "title": "Brand Bharat 2035 - Building India's Next Iconic Brands",
-   "org": "Xavier School of Management (XLRI), Delhi",
-   "festival": "",
-   "ends": "2026-12-18T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/brand-bharat-2035-building-indias-next-iconic-brands-xlri-delhi-1836982",
-   "region": "online",
-   "match": null,
-   "track": "Marketing"
-  },
-  {
-   "id": 1859472,
-   "title": "Prod-A-Thon - ProdExpo 6.0",
-   "org": "Indian Institute of Management (IIM), Calcutta",
-   "festival": "",
-   "ends": "2026-12-19T11:00:00+05:30",
-   "url": "https://unstop.com/competitions/prod-a-thon-prodexpo-60-iim-calcutta-1859472",
-   "region": "online",
-   "match": null,
-   "track": "Product"
-  },
-  {
-   "id": 1828367,
-   "title": "Industry Odyssey : A National Industry Analysis Challenge",
-   "org": "Indian Institute of Management (IIM), Udaipur",
-   "festival": "",
-   "ends": "2026-12-25T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/industry-odyssey-a-national-industry-analysis-challenge--1828367",
-   "region": "online",
-   "match": null,
-   "track": "Strategy"
-  },
-  {
-   "id": 1849929,
-   "title": "Operacle 8.0",
-   "org": "Indian Institute of Management (IIM), Kashipur",
-   "festival": "",
-   "ends": "2026-12-26T11:59:22+05:30",
-   "url": "https://unstop.com/competitions/operacle-80-iim-kashipur-1849929",
-   "region": "online",
-   "match": null,
-   "track": "Ops"
-  },
-  {
-   "id": 1827110,
-   "title": "Endgame × Cesim Elite 2026",
-   "org": "Indian Institute of Management (IIM), Kashipur",
-   "festival": "",
-   "ends": "2026-12-24T23:59:52+05:30",
-   "url": "https://unstop.com/competitions/endgame-cesim-elite-2026-iim-kashipur-1827110",
-   "region": "online",
-   "match": null,
-   "track": "Strategy"
-  },
-  {
-   "id": 1862803,
-   "title": "Concept-O-Mania",
-   "org": "Indian Institute of Management (IIM), Raipur",
-   "festival": "",
-   "ends": "2026-12-28T16:59:11+05:30",
-   "url": "https://unstop.com/competitions/concept-o-mania--1862803",
-   "region": "online",
-   "match": null,
-   "track": "Marketing"
-  },
-  {
-   "id": 1790448,
-   "title": "CHAKRAVYUH - The Flagship Business Event Of Xaviesta 5.0",
-   "org": "Xavier Business School (XBS), St. Xavier's University, Kolkata",
-   "festival": "",
-   "ends": "2026-12-18T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/chakravyuh-the-flagship-business-event-of-xaviesta-50-xaviesta-50-kaalchakra-xavier-business-school-xbs-st--1790448",
    "region": "hybrid",
    "match": null,
    "track": "General"
