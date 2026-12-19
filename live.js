@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "source": "unstop.com",
  "items": [
   {
@@ -19,7 +19,7 @@ window.LIVE = {
    "title": "Position or Pivot: The Marketing Case Competition",
    "org": "Indian Institute of Management (IIM), Guwahati",
    "festival": "",
-   "ends": "2026-12-18T18:00:00+05:30",
+   "ends": "2026-12-25T18:00:00+05:30",
    "url": "https://unstop.com/competitions/position-or-pivot-the-marketing-case-competition-indian-institute-of-management-iim-guwahati-1840474",
    "region": "online",
    "match": null,
@@ -41,7 +41,7 @@ window.LIVE = {
    "title": "Strategy Storm’s Case Competition",
    "org": "Indian Institute of Technology (IIT), Guwahati",
    "festival": "",
-   "ends": "2026-12-18T23:59:57+05:30",
+   "ends": "2026-12-19T15:00:57+05:30",
    "url": "https://unstop.com/competitions/strategy-storm-2027-iit-guwahati-1835137",
    "region": "online",
    "match": "Strategy Storm",
@@ -140,7 +140,7 @@ window.LIVE = {
    "title": "Zero To One - Product Management Hackathon",
    "org": "Indian Institute of Management (IIM), Mumbai",
    "festival": "",
-   "ends": "2026-12-18T23:59:00+05:30",
+   "ends": "2026-12-20T23:59:00+05:30",
    "url": "https://unstop.com/competitions/zero-to-one-product-management-hackathon-iim-mumbai-1848590",
    "region": "online",
    "match": null,
