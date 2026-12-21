@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "source": "unstop.com",
  "items": [
   {
@@ -35,17 +35,6 @@ window.LIVE = {
    "region": "hybrid",
    "match": null,
    "track": "Strategy"
-  },
-  {
-   "id": 1850407,
-   "title": "Finanza'27: ValQuest - Valuation Case Competition",
-   "org": "Indian Institute of Management (IIM), Lucknow",
-   "festival": "",
-   "ends": "2026-12-20T19:59:00+05:30",
-   "url": "https://unstop.com/competitions/finanza27-valquest-valuation-case-competition-iim-lucknow-1850407",
-   "region": "hybrid",
-   "match": null,
-   "track": "Finance"
   },
   {
    "id": 1796767,
@@ -90,17 +79,6 @@ window.LIVE = {
    "region": "online",
    "match": null,
    "track": "General"
-  },
-  {
-   "id": 1848590,
-   "title": "Zero To One - Product Management Hackathon",
-   "org": "Indian Institute of Management (IIM), Mumbai",
-   "festival": "",
-   "ends": "2026-12-20T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/zero-to-one-product-management-hackathon-iim-mumbai-1848590",
-   "region": "online",
-   "match": null,
-   "track": "Product"
   },
   {
    "id": 1840049,
