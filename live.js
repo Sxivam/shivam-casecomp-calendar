@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "source": "unstop.com",
  "items": [
   {
@@ -8,7 +8,7 @@ window.LIVE = {
    "title": "The National Marketing Case Competition",
    "org": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
    "festival": "",
-   "ends": "2026-12-23T23:59:00+05:30",
+   "ends": "2026-12-26T23:59:00+05:30",
    "url": "https://unstop.com/competitions/national-marketing-case-competition-indian-institute-of-management-iim-kozhikode-kochi-campus-1845343",
    "region": "online",
    "match": null,
