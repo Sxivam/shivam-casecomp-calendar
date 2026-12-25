@@ -1,6 +1,6 @@
 /* The Fest Map data. Edited by hand and by the weekly updater (scripts/update.mjs). */
 window.FEST = {
- "checked": "2026-12-15",
+ "checked": "2026-12-25",
  "events": [
   {
    "n": "Shaastra",
@@ -42,7 +42,8 @@ window.FEST = {
     "site": "https://www.iith.ac.in/elan_nvision/",
     "ig": "elan_nvision.iith",
     "unstop": "https://unstop.com/college-fests/elan-nvision-2026-indian-institute-of-technology-iit-hyderabad-418065"
-   }
+   },
+   "start": "2027-01-08"
   },
   {
    "n": "Dhruva",
@@ -331,7 +332,8 @@ window.FEST = {
    "links": {
     "site": "https://caic.iitd.ac.in/tryst/",
     "ig": "tryst.iitd"
-   }
+   },
+   "start": "2027-01-29"
   },
   {
    "n": "Technex",
@@ -354,8 +356,8 @@ window.FEST = {
    "n": "Zeitgeist",
    "inst": "IIT Ropar",
    "it": "IIT",
-   "m": 3,
-   "d": "Mid-March",
+   "m": 10,
+   "d": "Late October",
    "org": "Cultural Council, IIT Ropar",
    "sub": "Cultural pro-nights + finance / marketing sub-events",
    "reg": "Early September",
@@ -368,7 +370,8 @@ window.FEST = {
     "site": "https://www.zeitgeist.org.in",
     "ig": "zeitgeist.iitrpr"
    },
-   "last": "Mar 13-15, 2026"
+   "last": "Oct 30 - Nov 1, 2026",
+   "done": true
   },
   {
    "n": "Tarang",
@@ -867,13 +870,14 @@ window.FEST = {
    ],
    "prize": "Eureka! ₹2 Cr",
    "star": true,
-   "last": "Dec 11-12, 2025",
+   "last": "Dec 12-13, 2026",
    "links": {
     "site": "https://www.ecell.in/esummit/",
     "ig": "iitbombay_ecell",
     "unstop": "https://unstop.com/competitions/eureka-2026-asias-largest-business-model-competition-eureka-2026-iit-bombay-1722930"
    },
-   "start": "2026-12-12"
+   "start": "2026-12-12",
+   "done": true
   },
   {
    "n": "Techfest",
@@ -929,15 +933,14 @@ window.FEST = {
    "links": {
     "web": "https://ktj.in"
    },
-   "added": "2026-11-05",
-   "isNew": true
+   "added": "2026-11-05"
   },
   {
    "n": "Pragyan",
    "inst": "NIT Trichy",
    "it": "NIT",
    "m": 2,
-   "d": "19-22 Feb 2026",
+   "d": "Late Feb",
    "org": "Students of NIT Tiruchirappalli",
    "sub": "Annual techno-managerial fest. Contests, hackathons, debates, workshops and industry sessions.",
    "reg": "See official site for event registrations",
@@ -950,8 +953,7 @@ window.FEST = {
     "site": "https://www.pragyan.org/",
     "ig": "https://www.instagram.com/pragyan_nitt/?hl=en"
    },
-   "added": "2026-11-05",
-   "isNew": true
+   "added": "2026-11-05"
   },
   {
    "added": "2026-12-05",
@@ -980,7 +982,7 @@ window.FEST = {
    "inst": "IIT Guwahati",
    "it": "Other",
    "m": 1,
-   "d": "15 Jan",
+   "d": "14-16 Jan",
    "org": "Consulting & Analytics Club, IIT Guwahati",
    "sub": "Flagship global case competition with an on-campus finale",
    "reg": "North-East",
@@ -990,8 +992,10 @@ window.FEST = {
    "star": false,
    "last": "2026",
    "links": {
-    "unstop": "https://unstop.com/competitions/strategy-storms-case-competition-2026-strategy-storm-2026-iit-guwahati-1605650"
-   }
+    "unstop": "https://unstop.com/competitions/strategy-storm-2027-iit-guwahati-1835137"
+   },
+   "start": "2027-01-14",
+   "prize": "Prizes worth ₹1,00,000"
   },
   {
    "added": "2026-12-05",

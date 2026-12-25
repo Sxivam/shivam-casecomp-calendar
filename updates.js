@@ -2,6 +2,116 @@
 window.UPDATES = {
  "runs": [
   {
+   "date": "2026-12-25",
+   "changes": [
+    {
+     "id": "Elan & nVision",
+     "name": "Elan & nVision",
+     "field": "start",
+     "from": null,
+     "to": "2027-01-08",
+     "source": "https://elannvision.org/"
+    },
+    {
+     "id": "Tryst",
+     "name": "Tryst",
+     "field": "start",
+     "from": null,
+     "to": "2027-01-29",
+     "source": "https://unstop.com/college-fests/tryst-2027-indian-institute-of-technology-iit-delhi-524587"
+    },
+    {
+     "id": "Zeitgeist",
+     "name": "Zeitgeist",
+     "field": "m",
+     "from": 3,
+     "to": 10,
+     "source": "https://www.iitrpr.ac.in/"
+    },
+    {
+     "id": "Zeitgeist",
+     "name": "Zeitgeist",
+     "field": "d",
+     "from": "Mid-March",
+     "to": "Late October",
+     "source": "https://www.iitrpr.ac.in/"
+    },
+    {
+     "id": "Zeitgeist",
+     "name": "Zeitgeist",
+     "field": "last",
+     "from": "Mar 13-15, 2026",
+     "to": "Oct 30 - Nov 1, 2026",
+     "source": "https://www.iitrpr.ac.in/"
+    },
+    {
+     "id": "Zeitgeist",
+     "name": "Zeitgeist",
+     "field": "done",
+     "from": null,
+     "to": true,
+     "source": "https://www.iitrpr.ac.in/"
+    },
+    {
+     "id": "E-Summit (Eureka!)",
+     "name": "E-Summit (Eureka!)",
+     "field": "last",
+     "from": "Dec 11-12, 2025",
+     "to": "Dec 12-13, 2026",
+     "source": "https://www.ecell.in/esummit/"
+    },
+    {
+     "id": "E-Summit (Eureka!)",
+     "name": "E-Summit (Eureka!)",
+     "field": "done",
+     "from": null,
+     "to": true,
+     "source": "https://www.ecell.in/esummit/"
+    },
+    {
+     "id": "Pragyan",
+     "name": "Pragyan",
+     "field": "d",
+     "from": "19-22 Feb 2026",
+     "to": "Late Feb",
+     "source": "https://ingenium.pragyan.org/"
+    },
+    {
+     "id": "Strategy Storm",
+     "name": "Strategy Storm",
+     "field": "d",
+     "from": "15 Jan",
+     "to": "14-16 Jan",
+     "source": "https://unstop.com/competitions/strategy-storm-2027-iit-guwahati-1835137"
+    },
+    {
+     "id": "Strategy Storm",
+     "name": "Strategy Storm",
+     "field": "start",
+     "from": null,
+     "to": "2027-01-14",
+     "source": "https://unstop.com/competitions/strategy-storm-2027-iit-guwahati-1835137"
+    },
+    {
+     "id": "Strategy Storm",
+     "name": "Strategy Storm",
+     "field": "prize",
+     "from": null,
+     "to": "Prizes worth ₹1,00,000",
+     "source": "https://unstop.com/competitions/strategy-storm-2027-iit-guwahati-1835137"
+    },
+    {
+     "id": "Strategy Storm",
+     "name": "Strategy Storm",
+     "field": "links.unstop",
+     "from": "https://unstop.com/competitions/strategy-storms-case-competition-2026-strategy-storm-2026-iit-guwahati-1605650",
+     "to": "https://unstop.com/competitions/strategy-storm-2027-iit-guwahati-1835137",
+     "source": "https://unstop.com/competitions/strategy-storm-2027-iit-guwahati-1835137"
+    }
+   ],
+   "live": 24
+  },
+  {
    "date": "2026-12-15",
    "changes": [
     {
@@ -228,5 +338,5 @@ window.UPDATES = {
    "live": 24
   }
  ],
- "last": "2026-12-15"
+ "last": "2026-12-25"
 };
