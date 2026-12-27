@@ -1,19 +1,8 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "source": "unstop.com",
  "items": [
-  {
-   "id": 1845343,
-   "title": "The National Marketing Case Competition",
-   "org": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
-   "festival": "",
-   "ends": "2026-12-26T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/national-marketing-case-competition-indian-institute-of-management-iim-kozhikode-kochi-campus-1845343",
-   "region": "online",
-   "match": null,
-   "track": "Marketing"
-  },
   {
    "id": 1875003,
    "title": "Prodcap - A Product Case Competition",
@@ -35,17 +24,6 @@ window.LIVE = {
    "region": "online",
    "match": null,
    "track": "Marketing"
-  },
-  {
-   "id": 1876333,
-   "title": "Hridayam Pulse: AI x Healthcare Case Competition",
-   "org": "Indian Institute of Technology (IIT), Madras",
-   "festival": "",
-   "ends": "2026-12-26T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/hridayam-pulse-ai-x-healthcare-case-competition-iit-madras-1876333",
-   "region": "hybrid",
-   "match": null,
-   "track": "General"
   },
   {
    "id": 1867325,
@@ -74,7 +52,7 @@ window.LIVE = {
    "title": "Samadhan 1.0: Academic Case Competition, IIM L",
    "org": "Indian Institute of Management Lucknow",
    "festival": "",
-   "ends": "2026-12-26T22:00:00+05:30",
+   "ends": "2026-12-31T23:59:00+05:30",
    "url": "https://unstop.com/competitions/samadhan-10-indian-institute-of-management-lucknow-1881397",
    "region": "hybrid",
    "match": null,
@@ -191,17 +169,6 @@ window.LIVE = {
    "track": "Ops"
   },
   {
-   "id": 1874211,
-   "title": "Peak Load: Operations When Demand Outruns Supply – OpsCentrix",
-   "org": "Indian Institute of Management (IIM), Rohtak",
-   "festival": "",
-   "ends": "2027-01-02T00:00:00+05:30",
-   "url": "https://unstop.com/competitions/peak-load-operations-when-demand-outruns-supply-opscentrix-infusion-2027-iim-rohtak-1874211",
-   "region": "online",
-   "match": null,
-   "track": "Ops"
-  },
-  {
    "id": 1859539,
    "title": "M&A Wars: The Game of Power & Wits",
    "org": "Management Development Institute (MDI), Gurgaon",
@@ -211,6 +178,17 @@ window.LIVE = {
    "region": "offline",
    "match": null,
    "track": "Finance"
+  },
+  {
+   "id": 1874211,
+   "title": "Peak Load: Operations When Demand Outruns Supply – OpsCentrix",
+   "org": "Indian Institute of Management (IIM), Rohtak",
+   "festival": "",
+   "ends": "2027-01-02T00:00:00+05:30",
+   "url": "https://unstop.com/competitions/peak-load-operations-when-demand-outruns-supply-opscentrix-infusion-2027-iim-rohtak-1874211",
+   "region": "online",
+   "match": null,
+   "track": "Ops"
   },
   {
    "id": 1874026,
@@ -224,23 +202,23 @@ window.LIVE = {
    "track": "Strategy"
   },
   {
-   "id": 1866164,
-   "title": "Neetishastra 2027",
-   "org": "Indian Institute of Management (IIM), Indore",
-   "festival": "",
-   "ends": "2027-01-10T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/neetishastra-2027-iim-indore-1866164",
-   "region": "online",
-   "match": null,
-   "track": "General"
-  },
-  {
    "id": 1864540,
    "title": "Boardroom Battle 3.0",
    "org": "Management Development Institute (MDI), Gurgaon",
    "festival": "",
    "ends": "2027-01-06T23:59:00+05:30",
    "url": "https://unstop.com/competitions/boardroom-battle-30-stratvision-2027-mdi-1864540",
+   "region": "online",
+   "match": null,
+   "track": "General"
+  },
+  {
+   "id": 1866164,
+   "title": "Neetishastra 2027",
+   "org": "Indian Institute of Management (IIM), Indore",
+   "festival": "",
+   "ends": "2027-01-10T23:59:00+05:30",
+   "url": "https://unstop.com/competitions/neetishastra-2027-iim-indore-1866164",
    "region": "online",
    "match": null,
    "track": "General"
