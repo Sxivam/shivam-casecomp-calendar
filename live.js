@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "source": "unstop.com",
  "items": [
   {
@@ -24,17 +24,6 @@ window.LIVE = {
    "region": "online",
    "match": null,
    "track": "Marketing"
-  },
-  {
-   "id": 1867325,
-   "title": "PARIVARTAN: The National Social Impact Case Competition",
-   "org": "Indian Institute of Management (IIM), Kozhikode - Kochi Campus",
-   "festival": "",
-   "ends": "2026-12-28T11:59:19+05:30",
-   "url": "https://unstop.com/competitions/parivartan-the-national-social-impact-case-competition-kaivalya-2027-indian-institute-of-management-iim-koz-1867325",
-   "region": "hybrid",
-   "match": null,
-   "track": "General"
   },
   {
    "id": 1859605,
@@ -158,28 +147,6 @@ window.LIVE = {
    "track": "Ops"
   },
   {
-   "id": 1845029,
-   "title": "Supply Chain Showdown: The Operations and Supply Chain Event | IRIS'27",
-   "org": "Indian Institute of Management (IIM), Indore",
-   "festival": "",
-   "ends": "2026-12-27T21:08:10+05:30",
-   "url": "https://unstop.com/competitions/chain-reaction-the-operations-and-supply-chain-event-iris27-iris-2027-iim-indores-flagship-fest-iim-indore-1845029",
-   "region": "hybrid",
-   "match": "IRIS",
-   "track": "Ops"
-  },
-  {
-   "id": 1859539,
-   "title": "M&A Wars: The Game of Power & Wits",
-   "org": "Management Development Institute (MDI), Gurgaon",
-   "festival": "",
-   "ends": "2027-01-07T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/ma-wars-the-game-of-power-wits-finconclave-100-mdi-1859539",
-   "region": "offline",
-   "match": null,
-   "track": "Finance"
-  },
-  {
    "id": 1874211,
    "title": "Peak Load: Operations When Demand Outruns Supply – OpsCentrix",
    "org": "Indian Institute of Management (IIM), Rohtak",
@@ -202,23 +169,23 @@ window.LIVE = {
    "track": "Strategy"
   },
   {
+   "id": 1859539,
+   "title": "M&A Wars: The Game of Power & Wits",
+   "org": "Management Development Institute (MDI), Gurgaon",
+   "festival": "",
+   "ends": "2027-01-07T23:59:00+05:30",
+   "url": "https://unstop.com/competitions/ma-wars-the-game-of-power-wits-finconclave-100-mdi-1859539",
+   "region": "offline",
+   "match": null,
+   "track": "Finance"
+  },
+  {
    "id": 1864540,
    "title": "Boardroom Battle 3.0",
    "org": "Management Development Institute (MDI), Gurgaon",
    "festival": "",
    "ends": "2027-01-06T23:59:00+05:30",
    "url": "https://unstop.com/competitions/boardroom-battle-30-stratvision-2027-mdi-1864540",
-   "region": "online",
-   "match": null,
-   "track": "General"
-  },
-  {
-   "id": 1866164,
-   "title": "Neetishastra 2027",
-   "org": "Indian Institute of Management (IIM), Indore",
-   "festival": "",
-   "ends": "2027-01-10T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/neetishastra-2027-iim-indore-1866164",
    "region": "online",
    "match": null,
    "track": "General"
