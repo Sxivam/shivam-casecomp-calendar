@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "source": "unstop.com",
  "items": [
   {
@@ -32,7 +32,7 @@ window.LIVE = {
    "festival": "",
    "ends": "2026-12-29T23:59:00+05:30",
    "url": "https://unstop.com/competitions/trajectory-by-monetrix-flagship-equity-research-case-competition-in-collaboration-with-caplexus-capital-fin-1859605",
-   "region": "hybrid",
+   "region": "online",
    "match": null,
    "track": "Finance"
   },
@@ -125,37 +125,15 @@ window.LIVE = {
    "track": "Analytics"
   },
   {
-   "id": 1875513,
-   "title": "Consigliere 13.0",
-   "org": "Narsee Monjee Institute of Management Studies (NMIMS), Mumbai",
+   "id": 1859539,
+   "title": "M&A Wars: The Game of Power & Wits",
+   "org": "Management Development Institute (MDI), Gurgaon",
    "festival": "",
-   "ends": "2027-01-03T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/consigliere-130-narsee-monjee-institute-of-management-studies-nmims-mumbai-1875513",
-   "region": "online",
+   "ends": "2027-01-07T23:59:00+05:30",
+   "url": "https://unstop.com/competitions/ma-wars-the-game-of-power-wits-finconclave-100-mdi-1859539",
+   "region": "offline",
    "match": null,
-   "track": "General"
-  },
-  {
-   "id": 1849929,
-   "title": "Operacle 8.0",
-   "org": "Indian Institute of Management (IIM), Kashipur",
-   "festival": "",
-   "ends": "2026-12-29T11:59:22+05:30",
-   "url": "https://unstop.com/competitions/operacle-80-iim-kashipur-1849929",
-   "region": "online",
-   "match": null,
-   "track": "Ops"
-  },
-  {
-   "id": 1874211,
-   "title": "Peak Load: Operations When Demand Outruns Supply – OpsCentrix",
-   "org": "Indian Institute of Management (IIM), Rohtak",
-   "festival": "",
-   "ends": "2027-01-02T00:00:00+05:30",
-   "url": "https://unstop.com/competitions/peak-load-operations-when-demand-outruns-supply-opscentrix-infusion-2027-iim-rohtak-1874211",
-   "region": "online",
-   "match": null,
-   "track": "Ops"
+   "track": "Finance"
   },
   {
    "id": 1874026,
@@ -167,17 +145,6 @@ window.LIVE = {
    "region": "online",
    "match": null,
    "track": "Strategy"
-  },
-  {
-   "id": 1859539,
-   "title": "M&A Wars: The Game of Power & Wits",
-   "org": "Management Development Institute (MDI), Gurgaon",
-   "festival": "",
-   "ends": "2027-01-07T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/ma-wars-the-game-of-power-wits-finconclave-100-mdi-1859539",
-   "region": "offline",
-   "match": null,
-   "track": "Finance"
   },
   {
    "id": 1864540,
