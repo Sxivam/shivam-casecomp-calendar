@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "source": "unstop.com",
  "items": [
   {
@@ -15,22 +15,11 @@ window.LIVE = {
    "track": "Product"
   },
   {
-   "id": 1881184,
-   "title": "Road to Bharat - A Marketing Case Competition",
-   "org": "Indian Institute of Management (IIM), Tiruchirappalli (Trichy)",
-   "festival": "",
-   "ends": "2026-12-29T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/road-to-bharat-a-marketing-case-competition-iim-tiruchirappalli-trichy-1881184",
-   "region": "online",
-   "match": null,
-   "track": "Marketing"
-  },
-  {
    "id": 1859605,
    "title": "Trajectory - Flagship Equity Research Case Competition",
    "org": "Management Development Institute (MDI), Gurgaon",
    "festival": "",
-   "ends": "2026-12-29T23:59:00+05:30",
+   "ends": "2026-12-30T23:59:00+05:30",
    "url": "https://unstop.com/competitions/trajectory-by-monetrix-flagship-equity-research-case-competition-in-collaboration-with-caplexus-capital-fin-1859605",
    "region": "online",
    "match": null,
@@ -134,28 +123,6 @@ window.LIVE = {
    "region": "offline",
    "match": null,
    "track": "Finance"
-  },
-  {
-   "id": 1874026,
-   "title": "Strategy Sprint-Off 4.0",
-   "org": "Management Development Institute (MDI), Gurgaon",
-   "festival": "",
-   "ends": "2027-01-04T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/strategy-sprint-off-40-stratvision-2027-mdi-1874026",
-   "region": "online",
-   "match": null,
-   "track": "Strategy"
-  },
-  {
-   "id": 1864540,
-   "title": "Boardroom Battle 3.0",
-   "org": "Management Development Institute (MDI), Gurgaon",
-   "festival": "",
-   "ends": "2027-01-06T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/boardroom-battle-30-stratvision-2027-mdi-1864540",
-   "region": "online",
-   "match": null,
-   "track": "General"
   }
  ]
 };
