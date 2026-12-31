@@ -1,6 +1,6 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "source": "unstop.com",
  "items": [
   {
@@ -13,17 +13,6 @@ window.LIVE = {
    "region": "online",
    "match": null,
    "track": "Product"
-  },
-  {
-   "id": 1859605,
-   "title": "Trajectory - Flagship Equity Research Case Competition",
-   "org": "Management Development Institute (MDI), Gurgaon",
-   "festival": "",
-   "ends": "2026-12-30T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/trajectory-by-monetrix-flagship-equity-research-case-competition-in-collaboration-with-caplexus-capital-fin-1859605",
-   "region": "online",
-   "match": null,
-   "track": "Finance"
   },
   {
    "id": 1881397,
@@ -43,17 +32,6 @@ window.LIVE = {
    "festival": "",
    "ends": "2027-01-04T23:59:00+05:30",
    "url": "https://unstop.com/competitions/indian-case-challenge-2027-icc-case-study-competition-iit-kharagpur-1867414",
-   "region": "online",
-   "match": null,
-   "track": "General"
-  },
-  {
-   "id": 1836369,
-   "title": "Ka-Ching X EJ Con'27 Grand Case Competition",
-   "org": "Narsee Monjee Institute of Management Studies (NMIMS), Mumbai",
-   "festival": "",
-   "ends": "2026-12-31T00:00:00+05:30",
-   "url": "https://unstop.com/competitions/ka-ching-x-ej-con27-grand-case-competition-narsee-monjee-institute-of-management-studies-nmims-mumbai-1836369",
    "region": "online",
    "match": null,
    "track": "General"
@@ -112,17 +90,6 @@ window.LIVE = {
    "region": "online",
    "match": null,
    "track": "Analytics"
-  },
-  {
-   "id": 1859539,
-   "title": "M&A Wars: The Game of Power & Wits",
-   "org": "Management Development Institute (MDI), Gurgaon",
-   "festival": "",
-   "ends": "2027-01-07T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/ma-wars-the-game-of-power-wits-finconclave-100-mdi-1859539",
-   "region": "offline",
-   "match": null,
-   "track": "Finance"
   }
  ]
 };
