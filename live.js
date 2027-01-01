@@ -1,25 +1,14 @@
 /* Open competitions on Unstop, refreshed by scripts/update.mjs. Titles, dates and links come straight from Unstop. */
 window.LIVE = {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "source": "unstop.com",
  "items": [
-  {
-   "id": 1875003,
-   "title": "Prodcap - A Product Case Competition",
-   "org": "IIT Kanpur",
-   "festival": "",
-   "ends": "2026-12-31T23:59:00+05:30",
-   "url": "https://unstop.com/competitions/prodcap-a-product-case-competition-iit-kanpur-1875003",
-   "region": "online",
-   "match": null,
-   "track": "Product"
-  },
   {
    "id": 1881397,
    "title": "Samadhan 1.0: Academic Case Competition, IIM L",
    "org": "Indian Institute of Management Lucknow",
    "festival": "",
-   "ends": "2026-12-31T23:59:00+05:30",
+   "ends": "2027-01-01T22:00:00+05:30",
    "url": "https://unstop.com/competitions/samadhan-10-indian-institute-of-management-lucknow-1881397",
    "region": "hybrid",
    "match": null,
@@ -74,7 +63,7 @@ window.LIVE = {
    "title": "nVisionX'27 Case Study",
    "org": "Elan & nVision",
    "festival": "",
-   "ends": "2027-01-01T15:00:21+05:30",
+   "ends": "2027-01-03T15:00:21+05:30",
    "url": "https://unstop.com/competitions/nvisionx27-case-study-elan-nvision-2027-elan-nvision-1870224",
    "region": "offline",
    "match": "Elan & nVision",
